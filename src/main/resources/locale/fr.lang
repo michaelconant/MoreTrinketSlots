@@ -1,0 +1,60 @@
+# Traduction réalisée par Caranud (https://steamcommunity.com/id/Caranud/)
+# Version de mod : 17/10/25 [2.7.3]
+# Version de jeu : 1.0.1 [17/10/25] (testé fonctionnel sur la 1.0.2)
+# Date de la dernière traduction : 16/11/2025
+# Note de Caranud : n’hésitez pas à reprendre cette traduction si je ne suis plus actif et disponible depuis un moment ! :) Je suis également sur le serveur Discord (https://discord.com/invite/HSvuUuA).
+
+[item]
+moretrinketslots_evilsprotector=Clip de ceinture maléfique
+moretrinketslots_queenspider=Porte-clés en patte d'araignée
+moretrinketslots_swampguardian=Étui de protection
+moretrinketslots_ancientvulture=Protège-poche
+moretrinketslots_reaper=Pochette à bijoux
+moretrinketslots_cryoqueen=Bracelet à charmes
+moretrinketslots_thecursedcrone=Couronne de la sorcière
+moretrinketslots_pestwarden=Fruit pestilenciel des marais
+moretrinketslots_sageandgrit=Sacoche en écailles de dragon
+moretrinketslots_motherslime=Sac étanche
+moretrinketslots_nightswarm=Sac bandoulière
+
+moretrinketslots_genericitem_1="Gérer son équipement de manière efficace"
+moretrinketslots_genericitem_2="L’encyclopédie des parures oubliées"
+moretrinketslots_genericitem_3="Le grimoire du fardeau élégant".
+moretrinketslots_genericitem_4="L’art de l’encombrement mystique"
+moretrinketslots_genericitem_5="Les secrets des porte-clefs multiples"
+moretrinketslots_genericitem_6="Le livre des bijoux vivants"
+moretrinketslots_genericitem_7="Le codex des charges invisibles"
+moretrinketslots_genericitem_8="L’équilibre des talismans"
+moretrinketslots_genericitem_9="Les secrets du sac sans fond éternel"
+
+moretrinketslots_testsword=Épée TEST
+
+[itemtooltip]
+emptypendanttip=Ce pendentif respire une énergie arcanique étrange qui vous vide de vos émotions...\nUtiliser cet objet augmente de manière permanente le nombre maximum d’accessoires portable en même temps.\nContinuez les quêtes de l’Ancien et combattez d’autres boss pour en obtenir davantage !
+piratesheathtip=Marin d’eau douce ! Un sacré butin que vous avez là !\nUtiliser cet objet augmente de manière permanente le nombre maximum d’accessoires portable.
+wizardsockettip=Ce composant arcanique, obtenu après une bataille épique, vous sera très utile.\nUtiliser cet objet augmente de manière permanente le nombre maximum d’accessoires portable.\nCeci est votre ultime récompense d’amélioration d’accessoire par défaut. [More Trinket Slots]
+
+moretrinketslots_evilsprotectortip=Arraché durement à une entité nocturne dans la forêt.\nUtiliser cet objet augmente de manière permanente le nombre maximum d’accessoires portables.\nContinuez les quêtes de l’Ancien et combattez d’autres boss pour en obtenir davantage !
+moretrinketslots_queenspidertip=Trouvé dans un cocon de la reine des araignées.\nUtiliser cet objet augmente de manière permanente le nombre maximum d’accessoires portable.
+moretrinketslots_swampguardiantip=Cet étui attire les moustiques mais pourrait encore être utile.\nUtiliser cet objet augmente de manière permanente le nombre maximum d’accessoires portable.
+moretrinketslots_ancientvulturetip=Bien que très chaud, cet étui est encore en bon état.\nUtiliser cet objet augmente de manière permanente le nombre maximum d’accessoires portable.
+moretrinketslots_piratecaptaintip=Yarr ! Un sacré butin que vous avez là !\nUtiliser cet objet augmente de manière permanente le nombre maximum d’accessoires portable.
+moretrinketslots_reapertip=Cette pochette respire l’énergie nécrotique...\nUtiliser cet objet augmente de manière permanente le nombre maximum d’accessoires portable.
+moretrinketslots_cryoqueentip=Un bracelet au froid mordant.\nUtiliser cet objet augmente de manière permanente le nombre maximum d’accessoires portable.
+moretrinketslots_thecursedcronetip=Sans doute maudit par sa précédente propriétaire, entre deux décoctions.\nUtiliser cet objet augmente de manière permanente le nombre maximum d’accessoires portable.
+moretrinketslots_pestwardentip=Encore un gardien des marécages terrassé !\nUtiliser cet objet augmente de manière permanente le nombre maximum d’accessoires portable.
+moretrinketslots_sageandgrittip=Les écailles trouvées sur les cadavres de ces deux dragons vous donnent une idée...\nUtiliser cet objet augmente de manière permanente le nombre maximum d’accessoires portable.
+moretrinketslots_motherslimetip=La membrane du limon vous donne une autre idée de maroquinerie.\nUtiliser cet objet augmente de manière permanente le nombre maximum d’accessoires portable.
+moretrinketslots_nightswarmtip=La peau des chauve-souris que vous avez abbatues va être réutilisée pour un ultime rangement d’accessoire.\nUtiliser cet objet augmente de manière permanente le nombre maximum d’accessoires portable\nCeci est votre ultime récompense d’amélioration d’accessoire évolutive. [More Trinket Slots]
+
+moretrinketslots_genericitem_1tip=Le guide des accessoires : Vol. 1\nLivre ce livre augmente de manière permanente le nombre maximum d’accessoires portable.
+moretrinketslots_genericitem_2tip=Le guide des accessoires : Vol. 2\nLivre ce livre augmente de manière permanente le nombre maximum d’accessoires portable.
+moretrinketslots_genericitem_3tip=Le guide des accessoires : Vol. 3\nLivre ce livre augmente de manière permanente le nombre maximum d’accessoires portable.
+moretrinketslots_genericitem_4tip=Le guide des accessoires : Vol. 4\nLivre ce livre augmente de manière permanente le nombre maximum d’accessoires portable.
+moretrinketslots_genericitem_5tip=Le guide des accessoires : Vol. 5\nLivre ce livre augmente de manière permanente le nombre maximum d’accessoires portable.
+moretrinketslots_genericitem_6tip=Le guide des accessoires : Vol. 6\nLivre ce livre augmente de manière permanente le nombre maximum d’accessoires portable.
+moretrinketslots_genericitem_7tip=Le guide des accessoires : Vol. 7\nLivre ce livre augmente de manière permanente le nombre maximum d’accessoires portable.
+moretrinketslots_genericitem_8tip=Le guide des accessoires : Vol. 8\nLivre ce livre augmente de manière permanente le nombre maximum d’accessoires portable.
+moretrinketslots_genericitem_9tip=Le guide des accessoires : Vol. 9\nLivre ce livre augmente de manière permanente le nombre maximum d’accessoires portable.
+
+moretrinketslots_testswordtip=Épée de développeur utilisée pour tester les récompenses données par les boss.
